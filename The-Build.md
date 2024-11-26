@@ -4,5 +4,5 @@ Although my intention is to gut the donor N64, there are a few original parts I 
 * Power switch - want to reuse this as my power switch
 * Reset button - will reuse this as one of the MiSTer hardware buttons (probably OSD)
 
-![N64 Internals](https://github.com/pat-scott/misterN64/blob/16262f271709e5b93bdf67c629b70a03b0e30d0b/wiki/images/n64_internals.jpg)
+![N64 Motherboard](https://github.com/pat-scott/misterN64/blob/f0842a9b223a6d0710ec9bb58688e7bc514ce9f9/wiki/images/n64_motherboard.jpg)
 
